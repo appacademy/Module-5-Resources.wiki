@@ -1,5 +1,5 @@
 Welcome to the Module-5-Resources wiki!
-`
+```js
 store = {
   session: {},
   spots: {
@@ -71,4 +71,4 @@ store = {
     },
   },
 };
-`
+```
